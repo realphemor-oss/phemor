@@ -138,7 +138,7 @@ export async function decryptBytes(
     return new Uint8Array(plain);
   } catch {
     throw new LicenseError(
-      "解密失败：激活码和这个单词包不匹配（可能是旧版本的包），请向老师换新的激活码。",
+      "解密失败：这是旧版加密的单词包。现在单词包已经全部免费，请到夸克网盘下载最新的免费版，再重新添加。",
       "key",
     );
   }

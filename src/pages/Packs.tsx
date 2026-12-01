@@ -46,7 +46,6 @@ const shareUrl = (() => {
 })();
 import { PackError } from "../packs/spec";
 import { toast } from "../ui/Toast";
-import { LicensePanel } from "./LicensePanel";
 
 const mb = (n: number) =>
   n >= 1e9
@@ -290,7 +289,7 @@ export function Packs({ route }: { route: Extract<Route, { page: "packs" }> }) {
         <section className="panel packs-share">
           <h3 className="eyebrow">第一步 · 去{PACK_SHARE.name}下载</h3>
           <p>
-            按你的阶段选包下载：<b>初中包</b>、<b>高中包</b>、<b>大学包</b>、
+            <b>全部免费，不需要激活码。</b>按你的阶段选包下载：<b>初中包</b>、<b>高中包</b>、<b>大学包</b>、
             <b>雅思进阶包</b>、<b>旅游包</b>
             。后一个包不含前一个包的词，想学几个就下几个，建议连 Wi-Fi。
           </p>
@@ -325,12 +324,6 @@ export function Packs({ route }: { route: Extract<Route, { page: "packs" }> }) {
           </p>
         </section>
       )}
-
-      <LicensePanel
-        packNames={Object.fromEntries(
-          (catalog ?? []).map((c) => [c.id, c.name]),
-        )}
-      />
 
       <div className="packs-grid">
         <section className="panel">
