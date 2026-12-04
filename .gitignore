@@ -1,5 +1,5 @@
 /node_modules/
-/dist/
+# dist 是成品网站，要进 GitHub，Cloudflare 直接发布它（不再构建）
 .local/
 .env
 .env.*
